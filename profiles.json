@@ -1,0 +1,331 @@
+[
+  {
+    "id": "p01",
+    "name": "Dr. Aisha Okafor",
+    "affiliation": "University of Cape Town",
+    "discipline": "Marine Ecology",
+    "skills": [
+      {"label": "coral reef ecology", "source": "user"},
+      {"label": "long-term field monitoring", "source": "user"},
+      {"label": "underwater photogrammetry", "source": "openalex", "source_ref": "W123"}
+    ],
+    "interests": ["climate-driven reef shifts", "Indian Ocean biogeography"],
+    "seeking": ["machine learning for image classification", "Bayesian hierarchical modeling"],
+    "needs": ["Looking for a collaborator to help classify ~80,000 reef survey images and quantify uncertainty in trend estimates."],
+    "recent_works": [
+      {"title": "Decadal shifts in coral cover across East African reefs", "abstract": "We synthesize 12 years of benthic survey data across 14 reef sites to document community shifts following marine heatwaves.", "id": "W123"},
+      {"title": "Photogrammetric reconstruction of reef rugosity at scale", "abstract": "A workflow combining diver-collected video with structure-from-motion for 3D reef metrics.", "id": "W124"}
+    ]
+  },
+  {
+    "id": "p02",
+    "name": "Dr. Ben Hartley",
+    "affiliation": "MIT CSAIL",
+    "discipline": "Computer Vision / ML",
+    "skills": [
+      {"label": "deep learning for image classification", "source": "user"},
+      {"label": "weakly supervised learning", "source": "openalex", "source_ref": "W201"},
+      {"label": "PyTorch", "source": "github", "source_ref": "bhartley"}
+    ],
+    "interests": ["scientific applications of computer vision", "ecology", "field deployment of ML"],
+    "seeking": ["domain experts with labeled ecological imagery", "real-world deployment partners"],
+    "needs": ["Looking for ecological datasets where image classification could replace manual annotation."],
+    "recent_works": [
+      {"title": "Self-training under noisy labels for fine-grained species ID", "abstract": "We present a self-distillation scheme for image classification when expert labels are sparse and noisy.", "id": "W201"}
+    ]
+  },
+  {
+    "id": "p03",
+    "name": "Dr. Carla Mendes",
+    "affiliation": "EMBL Heidelberg",
+    "discipline": "Bioinformatics / Genomics",
+    "skills": [
+      {"label": "population genomics", "source": "user"},
+      {"label": "machine learning on genomic data", "source": "openalex", "source_ref": "W301"},
+      {"label": "Snakemake pipelines", "source": "user"}
+    ],
+    "interests": ["adaptation to environmental stress", "non-model organisms"],
+    "seeking": ["field ecologists with sample collections", "marine biologists studying thermal tolerance"],
+    "needs": ["Want to apply ML-based selection scans to non-model marine species; need partners with sequenced populations."],
+    "recent_works": [
+      {"title": "Detecting polygenic selection from population WGS using gradient boosting", "abstract": "A supervised ML approach for selection inference, validated on simulated and empirical datasets.", "id": "W301"}
+    ]
+  },
+  {
+    "id": "p04",
+    "name": "Dr. David Park",
+    "affiliation": "Korea Advanced Institute of Science and Technology",
+    "discipline": "Materials Science",
+    "skills": [
+      {"label": "biomineralization", "source": "user"},
+      {"label": "X-ray diffraction", "source": "openalex", "source_ref": "W401"},
+      {"label": "electron microscopy", "source": "user"}
+    ],
+    "interests": ["calcium carbonate structures", "bio-inspired materials"],
+    "seeking": ["marine biologists with access to coral or mollusk samples"],
+    "needs": ["Need access to a range of coral skeletal samples to characterize crystallographic variation across species."],
+    "recent_works": [
+      {"title": "Nanoscale structure of nacreous biocomposites", "abstract": "Combined XRD and TEM analysis of nacre across mollusk species reveals a conserved aragonite tablet motif.", "id": "W401"}
+    ]
+  },
+  {
+    "id": "p05",
+    "name": "Dr. Elena Rossi",
+    "affiliation": "Università di Bologna",
+    "discipline": "Climate Science",
+    "skills": [
+      {"label": "ocean general circulation modeling", "source": "user"},
+      {"label": "high-resolution downscaling", "source": "openalex", "source_ref": "W501"}
+    ],
+    "interests": ["regional ocean projections", "marine heatwaves"],
+    "seeking": ["ecologists who can interpret biological consequences of physical projections"],
+    "needs": ["Have produced 1-km resolution Mediterranean projections through 2100; need biological collaborators to ground-truth ecological implications."],
+    "recent_works": [
+      {"title": "High-resolution Mediterranean Sea projections under SSP3-7.0", "abstract": "We present downscaled regional ocean projections including marine heatwave statistics through end of century.", "id": "W501"}
+    ]
+  },
+  {
+    "id": "p06",
+    "name": "Dr. Felix Nguyen",
+    "affiliation": "Smithsonian Tropical Research Institute",
+    "discipline": "Microbial Ecology",
+    "skills": [
+      {"label": "coral microbiome sequencing", "source": "user"},
+      {"label": "16S amplicon analysis", "source": "openalex", "source_ref": "W601"},
+      {"label": "metagenomic assembly", "source": "user"}
+    ],
+    "interests": ["holobiont ecology", "disease emergence"],
+    "seeking": ["oceanographers who can characterize physical environment around sample sites", "statisticians for compositional data"],
+    "needs": ["Have 4 years of paired microbiome + reef-state samples; need help disentangling environmental covariates."],
+    "recent_works": [
+      {"title": "Microbiome shifts precede visible bleaching in Caribbean corals", "abstract": "Time-series 16S data shows shifts in Symbiodiniaceae-associated bacteria preceding bleaching events by ~2 weeks.", "id": "W601"}
+    ]
+  },
+  {
+    "id": "p07",
+    "name": "Dr. Grace Olsen",
+    "affiliation": "University of Washington",
+    "discipline": "Statistics",
+    "skills": [
+      {"label": "Bayesian hierarchical modeling", "source": "user"},
+      {"label": "Stan / PyMC", "source": "github", "source_ref": "golsen"},
+      {"label": "compositional data analysis", "source": "openalex", "source_ref": "W701"}
+    ],
+    "interests": ["ecological applications of Bayesian methods", "uncertainty quantification"],
+    "seeking": ["ecologists with messy field data and real decisions to make"],
+    "needs": ["Looking for applied projects where Bayesian uncertainty quantification can change a management decision."],
+    "recent_works": [
+      {"title": "Hierarchical models for sparse ecological time series", "abstract": "Methods for partial pooling across sites with unequal observation effort, with applications to seabird counts.", "id": "W701"}
+    ]
+  },
+  {
+    "id": "p08",
+    "name": "Dr. Hiroshi Tanaka",
+    "affiliation": "Tokyo Institute of Technology",
+    "discipline": "Robotics / Engineering",
+    "skills": [
+      {"label": "underwater autonomous vehicles", "source": "user"},
+      {"label": "embedded computer vision", "source": "openalex", "source_ref": "W801"},
+      {"label": "low-cost sensor design", "source": "user"}
+    ],
+    "interests": ["scalable ocean observation", "open hardware"],
+    "seeking": ["marine scientists with deployment opportunities and survey design needs"],
+    "needs": ["Have a fleet of 6 low-cost AUVs ready for field testing; need a marine partner with reefs or coastal sites to survey."],
+    "recent_works": [
+      {"title": "A low-cost AUV for shallow-reef visual survey", "abstract": "Hardware and software for a sub-$3k AUV with onboard image classification.", "id": "W801"}
+    ]
+  },
+  {
+    "id": "p09",
+    "name": "Dr. Iris Chen",
+    "affiliation": "Stanford School of Medicine",
+    "discipline": "Public Health / One Health",
+    "skills": [
+      {"label": "infectious disease epidemiology", "source": "user"},
+      {"label": "spatial epidemiology", "source": "openalex", "source_ref": "W901"}
+    ],
+    "interests": ["zoonotic spillover", "environmental drivers of disease"],
+    "seeking": ["ecologists tracking wildlife populations near human settlements", "climate scientists with regional projections"],
+    "needs": ["Building a One Health surveillance framework for Southeast Asia; need ecological and climate collaborators."],
+    "recent_works": [
+      {"title": "Land-use change and zoonotic risk in Southeast Asia", "abstract": "We model spillover risk as a function of forest fragmentation, livestock density, and climate.", "id": "W901"}
+    ]
+  },
+  {
+    "id": "p10",
+    "name": "Dr. Jonas Weber",
+    "affiliation": "ETH Zürich",
+    "discipline": "Chemistry",
+    "skills": [
+      {"label": "solid-state NMR spectroscopy", "source": "user"},
+      {"label": "natural product chemistry", "source": "openalex", "source_ref": "W1001"}
+    ],
+    "interests": ["bioactive marine compounds", "structure determination"],
+    "seeking": ["marine biologists with extracts of interest", "chemical ecologists"],
+    "needs": ["Have NMR capacity and want collaborators with marine extracts of suspected ecological function."],
+    "recent_works": [
+      {"title": "Structure of a novel diterpene from a Pacific sponge", "abstract": "Solid-state NMR structure determination of a bioactive diterpene with antifouling properties.", "id": "W1001"}
+    ]
+  },
+  {
+    "id": "p11",
+    "name": "Dr. Karim Haddad",
+    "affiliation": "American University of Beirut",
+    "discipline": "Chemical Ecology",
+    "skills": [
+      {"label": "marine chemical ecology", "source": "user"},
+      {"label": "behavioral assays", "source": "openalex", "source_ref": "W1101"},
+      {"label": "field extraction of natural products", "source": "user"}
+    ],
+    "interests": ["coral-microbe-fish chemical signaling", "antifouling defenses"],
+    "seeking": ["analytical chemists with NMR or high-res MS"],
+    "needs": ["Have a library of ~120 reef invertebrate extracts with bioactivity profiles; need structural chemistry expertise."],
+    "recent_works": [
+      {"title": "Chemical cues mediating coral settlement in degraded reefs", "abstract": "Behavioral assays demonstrating species-specific chemical cues for coral larval settlement.", "id": "W1101"}
+    ]
+  },
+  {
+    "id": "p12",
+    "name": "Dr. Lila Patel",
+    "affiliation": "Indian Institute of Science",
+    "discipline": "Physics / Fluid Dynamics",
+    "skills": [
+      {"label": "computational fluid dynamics", "source": "user"},
+      {"label": "high-performance computing", "source": "openalex", "source_ref": "W1201"}
+    ],
+    "interests": ["biological flows", "turbulence at small scales"],
+    "seeking": ["biologists working on flow-mediated processes (filter feeding, larval transport, biofilms)"],
+    "needs": ["Open to applying CFD to biological systems; especially interested in reef-scale flow problems."],
+    "recent_works": [
+      {"title": "Direct numerical simulation of flow over rough biotic surfaces", "abstract": "DNS of turbulent boundary layers over surfaces with roughness mimicking coral colonies.", "id": "W1201"}
+    ]
+  },
+  {
+    "id": "p13",
+    "name": "Dr. Mateo Alvarez",
+    "affiliation": "Universidad Nacional Autónoma de México",
+    "discipline": "Anthropology",
+    "skills": [
+      {"label": "ethnographic fieldwork in coastal communities", "source": "user"},
+      {"label": "qualitative analysis", "source": "openalex", "source_ref": "W1301"}
+    ],
+    "interests": ["traditional ecological knowledge", "community-based conservation"],
+    "seeking": ["natural scientists open to integrating local knowledge into research design"],
+    "needs": ["Building a multi-year project with Caribbean fishing communities; seeking marine science partners willing to co-design questions."],
+    "recent_works": [
+      {"title": "Fishers' knowledge of seasonal reef change in Quintana Roo", "abstract": "Ethnographic study documenting and validating local knowledge of reef phenology.", "id": "W1301"}
+    ]
+  },
+  {
+    "id": "p14",
+    "name": "Dr. Nadia Volkov",
+    "affiliation": "University of Edinburgh",
+    "discipline": "Science of Science / HCI",
+    "skills": [
+      {"label": "citizen science platform design", "source": "user"},
+      {"label": "mixed-methods research", "source": "openalex", "source_ref": "W1401"}
+    ],
+    "interests": ["broadening participation in research", "platform incentive design"],
+    "seeking": ["scientists with data collection bottlenecks suitable for citizen scientists"],
+    "needs": ["Looking for projects where a citizen science layer would meaningfully accelerate data collection."],
+    "recent_works": [
+      {"title": "Why citizen scientists stay (and leave): a longitudinal study", "abstract": "Mixed-methods study of participant retention across 5 marine and terrestrial citizen science projects.", "id": "W1401"}
+    ]
+  },
+  {
+    "id": "p15",
+    "name": "Dr. Owen Brennan",
+    "affiliation": "Trinity College Dublin",
+    "discipline": "Paleontology / Geology",
+    "skills": [
+      {"label": "coral paleoclimatology", "source": "user"},
+      {"label": "stable isotope geochemistry", "source": "openalex", "source_ref": "W1501"}
+    ],
+    "interests": ["Holocene climate variability", "long-term reef baselines"],
+    "seeking": ["modern reef ecologists for analogs", "climate modelers"],
+    "needs": ["Have a 4,000-year coral isotope record; want to compare with modern reef condition and climate model output."],
+    "recent_works": [
+      {"title": "A 4-millennium coral isotope record from the western Pacific", "abstract": "Annually resolved δ18O record showing decadal variability and recent unprecedented warming.", "id": "W1501"}
+    ]
+  },
+  {
+    "id": "p16",
+    "name": "Dr. Priya Ramaswamy",
+    "affiliation": "Cornell University",
+    "discipline": "Veterinary Pathology",
+    "skills": [
+      {"label": "histopathology of marine invertebrates", "source": "user"},
+      {"label": "diagnostic pathology", "source": "openalex", "source_ref": "W1601"}
+    ],
+    "interests": ["coral disease", "diagnostic standardization"],
+    "seeking": ["microbial ecologists", "field collaborators with diseased samples"],
+    "needs": ["Building a reference atlas of coral disease histology; need samples from diverse geographies."],
+    "recent_works": [
+      {"title": "Histopathological signatures of stony coral tissue loss disease", "abstract": "A standardized scoring system for SCTLD lesions across 12 coral species.", "id": "W1601"}
+    ]
+  },
+  {
+    "id": "p17",
+    "name": "Dr. Quentin Laurent",
+    "affiliation": "Sorbonne Université",
+    "discipline": "Plant Biology",
+    "skills": [
+      {"label": "plant-microbe symbiosis", "source": "user"},
+      {"label": "transcriptomics", "source": "openalex", "source_ref": "W1701"}
+    ],
+    "interests": ["nutrient exchange in symbioses", "comparative symbiosis biology"],
+    "seeking": ["coral biologists studying Symbiodiniaceae partnerships"],
+    "needs": ["Want to extend mycorrhizal nutrient-exchange frameworks to coral-algal symbiosis; need a coral collaborator."],
+    "recent_works": [
+      {"title": "Conserved transporters in mycorrhizal symbioses", "abstract": "Comparative transcriptomics across plant-fungal symbioses identifies a conserved nutrient exchange module.", "id": "W1701"}
+    ]
+  },
+  {
+    "id": "p18",
+    "name": "Dr. Rosa Klein",
+    "affiliation": "Max Planck Institute for Evolutionary Biology",
+    "discipline": "Evolutionary Genetics",
+    "skills": [
+      {"label": "comparative genomics", "source": "user"},
+      {"label": "phylogenomics", "source": "openalex", "source_ref": "W1801"}
+    ],
+    "interests": ["gene family evolution", "adaptation in symbioses"],
+    "seeking": ["symbiosis biologists across systems", "bioinformaticians for ML on phylogenetic data"],
+    "needs": ["Have assembled genomes for ~30 symbiotic species; want collaborators for phenotype-genotype mapping."],
+    "recent_works": [
+      {"title": "Convergent gene loss across obligate symbionts", "abstract": "Phylogenomic analysis of 30 obligate symbiotic species reveals shared patterns of metabolic gene loss.", "id": "W1801"}
+    ]
+  },
+  {
+    "id": "p19",
+    "name": "Dr. Sam Ortiz",
+    "affiliation": "NOAA Pacific Marine Environmental Laboratory",
+    "discipline": "Physical Oceanography",
+    "skills": [
+      {"label": "in situ ocean observation", "source": "user"},
+      {"label": "mooring and sensor networks", "source": "openalex", "source_ref": "W1901"}
+    ],
+    "interests": ["coastal upwelling", "linking physics to biogeochemistry"],
+    "seeking": ["microbial and biogeochemical ecologists working at sites with physical oceanographic data"],
+    "needs": ["Operate moored sensors at 8 reef and coastal sites; happy to provide co-located physical data to biological collaborators."],
+    "recent_works": [
+      {"title": "Variability of nearshore temperature and pH at Pacific reef sites", "abstract": "Multi-year mooring records reveal substantial sub-daily variability in temperature and pH at reef scales.", "id": "W1901"}
+    ]
+  },
+  {
+    "id": "p20",
+    "name": "Dr. Tasha Wright",
+    "affiliation": "Howard University",
+    "discipline": "Science Communication",
+    "skills": [
+      {"label": "data visualization", "source": "user"},
+      {"label": "narrative science writing", "source": "openalex", "source_ref": "W2001"}
+    ],
+    "interests": ["communicating climate and ocean science", "broadening audiences"],
+    "seeking": ["scientists with compelling results that aren't reaching wider audiences"],
+    "needs": ["Looking for 2-3 ocean/climate research projects to translate into public-facing visual stories this year."],
+    "recent_works": [
+      {"title": "Visual storytelling for marine heatwaves: an evaluation", "abstract": "Comparative study of audience comprehension across narrative, infographic, and dashboard formats.", "id": "W2001"}
+    ]
+  }
+]

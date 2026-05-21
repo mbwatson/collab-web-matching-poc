@@ -1,0 +1,10 @@
+[project]
+name = "collab-web-matching-poc"
+version = "0.1.0"
+description = "Proof-of-concept cross-disciplinary research collaborator matcher."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+    "sentence-transformers>=2.7",
+]
