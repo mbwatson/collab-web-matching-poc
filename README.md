@@ -22,6 +22,7 @@ user-correctability that any trustworthy collaboration platform depends on.
 
 | File | Purpose |
 |---|---|
+| [`ARCHITECTURE.md`](./ARCHITECTURE.md) | Design notes: the hypothesis being tested, the data shape, how the matching algorithm works, and the limitations of this prototype. |
 | `match.py` | The matching script. Loads profiles, embeds them, ranks candidates with complementarity-biased scoring, and prints structured reasons. |
 | `profiles.json` | Twenty hand-crafted researcher profiles spanning disciplines, chosen to exercise cross-disciplinary matching. |
 | `pyproject.toml` | Project metadata and dependencies (`numpy`, `sentence-transformers`). |
